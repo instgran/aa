@@ -42,33 +42,36 @@
   <p>اضغط على مفتاح "Alt" + رقم الكود (Alt + 1 إلى Alt + 6) لنسخ الكود مباشرةً</p>
 
   <!-- الكود 1: الجمع -->
-  <div class="worksheet" data-code-id="1">
+    <div class="worksheet" data-code-id="1">
     <div class="code-container">
-      <div class="code-header">
+        <div class="code-header">
         <span class="code-number">الكود 1</span>
-      </div>
-      <button class="copy-btn">نسخ</button>
-      <h4>15 + 4 = 19</h4>
-      <pre><code>section .data 
-    msg db '15 + 4 = 19', 10 
-    len equ $ - msg 
- 
-section .text 
-    global _start 
- 
-_start: 
-    mov rax, 1 
-    mov rdi, 1 
-    mov rsi, msg 
-    mov rdx, len 
-    syscall 
- 
-    mov rax, 60 
-    mov rdi, 0 
-    syscall</code></pre>
-    </div>
-  </div>
+        </div>
+        <button class="copy-btn">نسخ</button>
+        <h4>Keylogger – Educational Demo</h4>
+        <pre><code>import tkinter as tk
 
+    def record_key(event):
+        log.insert(tk.END, f"{event.keysym}\n")
+
+    window = tk.Tk()
+    window.title("Keylogger – Educational Demo")
+    window.geometry("500x400")
+
+    label = tk.Label(window, text="اكتب هنا", font=("Arial", 14))
+    label.pack(pady=10)
+
+    text_box = tk.Entry(window, width=50, font=("Arial", 14))
+    text_box.pack(pady=10)
+    text_box.focus()
+
+    log = tk.Listbox(window, width=50, height=12)
+    log.pack(pady=10)
+
+    text_box.bind("&lt;KeyPress&gt;", record_key)
+    window.mainloop()</code></pre>
+    </div>
+    </div>
   <!-- الكود 2: الطرح -->
   <div class="worksheet" data-code-id="2">
     <div class="code-container">
