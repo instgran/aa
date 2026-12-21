@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>أكواد Assembly x86_64 - HAMD</title>
+  <title>instgrn</title>
     <style>
     body { font-family: Arial, sans-serif; direction: rtl; margin: 0; padding: 0; background: #f0f2f5; }
     #main-content { padding: 20px; display: none; }
@@ -42,36 +42,37 @@
   <p>اضغط على مفتاح "Alt" + رقم الكود (Alt + 1 إلى Alt + 6) لنسخ الكود مباشرةً</p>
 
   <!-- الكود 1: الجمع -->
-    <div class="worksheet" data-code-id="1">
-    <div class="code-container">
-        <div class="code-header">
-        <span class="code-number">الكود 1</span>
-        </div>
-        <button class="copy-btn">نسخ</button>
-        <h4>Keylogger – Educational Demo</h4>
-        <pre><code>import tkinter as tk
-
-    def record_key(event):
-        log.insert(tk.END, f"{event.keysym}\n")
-
-    window = tk.Tk()
-    window.title("Keylogger – Educational Demo")
-    window.geometry("500x400")
-
-    label = tk.Label(window, text="اكتب هنا", font=("Arial", 14))
-    label.pack(pady=10)
-
-    text_box = tk.Entry(window, width=50, font=("Arial", 14))
-    text_box.pack(pady=10)
-    text_box.focus()
-
-    log = tk.Listbox(window, width=50, height=12)
-    log.pack(pady=10)
-
-    text_box.bind("&lt;KeyPress&gt;", record_key)
-    window.mainloop()</code></pre>
+   <div class="worksheet" data-code-id="1">
+  <div class="code-container">
+    <div class="code-header">
+      <span class="code-number">الكود 1</span>
     </div>
-    </div>
+    <button class="copy-btn">نسخ</button>
+    <h4>Keylogger – Educational Demo</h4>
+    <pre><code>import tkinter as tk
+
+def record_key(event):
+    log.insert(tk.END, f"{event.keysym}\n")
+
+window = tk.Tk()
+window.title("Keylogger – Educational Demo")
+window.geometry("500x400")
+
+label = tk.Label(window, text="اكتب هنا", font=("Arial", 14))
+label.pack(pady=10)
+
+text_box = tk.Entry(window, width=50, font=("Arial", 14))
+text_box.pack(pady=10)
+text_box.focus()
+
+log = tk.Listbox(window, width=50, height=12)
+log.pack(pady=10)
+
+text_box.bind("&lt;KeyPress&gt;", record_key)
+
+window.mainloop()</code></pre>
+  </div>
+</div>
   <!-- الكود 2: الطرح -->
   <div class="worksheet" data-code-id="2">
     <div class="code-container">
